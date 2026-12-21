@@ -39,7 +39,7 @@ dr <- list(
   n_variable_features = 3000,
   n_pcs               = 50,
   dims                = 1:30,
-  resolution          = 0.5
+  resolution          = 0.8
 )
 
 mk <- list(
@@ -137,11 +137,13 @@ write.csv(
 # ---------------------------------------------------------------------------
 marker_genes <- c(
   "CD3D", "CD3E", "TRAC",        # T cells
+  "CD4", "CD8A",                 # CD4+ / CD8+ T cell subsets
   "MS4A1", "CD79A",              # B cells
   "NKG7", "GNLY",                # NK cells
   "LYZ", "LST1",                 # Myeloid cells
   "S100A8", "S100A9",            # Neutrophils / inflammatory myeloid cells
   "FCGR3A", "MS4A7",             # Monocytes / macrophages
+  "CD68", "CD163",               # Macrophages
   "MKI67", "TOP2A"               # Proliferating cells
 )
 
