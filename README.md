@@ -114,7 +114,7 @@ docs/session_info_01.txt
 | Variable genes | `nfeatures` | 3000 |
 | PCA | `npcs` | 50 |
 | Clustering | `dims` | 1:30 |
-| Clustering | `resolution` | 0.5 |
+| Clustering | `resolution` | 0.8 |
 | Marker analysis | `only.pos / min.pct / logfc.threshold` | TRUE / 0.25 / 0.25 |
 
 All thresholds are recorded in `docs/analysis_notes.md` and should be adjusted according to species, tissue type and sequencing depth.
@@ -125,6 +125,7 @@ All thresholds are recorded in `docs/analysis_notes.md` and should be adjusted a
 | --- | --- | --- | --- |
 | v1.0 | `main` | 2026-12-21 | Initial workflow: object creation, QC, clustering and marker analysis |
 | v1.1 | `revision_1` → `main` (Pull Request #1) | 2026-12-21 | QC threshold tightened: `percent.mt < 15` → `percent.mt < 10` |
+| v1.2 | `revision_2` → `main` (Pull Request #2) | 2026-12-21 | Clustering resolution 0.5 → 0.8; immune marker panel extended with CD4, CD8A, CD68, CD163 |
 
 ## Branch conventions
 

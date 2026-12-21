@@ -51,7 +51,7 @@ percent.mt < 10
 ```text
 Variable genes = 3000
 PCA dimensions = 1:30 (npcs = 50)
-Resolution = 0.5
+Resolution = 0.8
 UMAP dimensions = 1:30
 ```
 
@@ -83,6 +83,8 @@ All thresholds are declared in the parameter block at the top of each script.
 | Version | Date | Change |
 | --- | --- | --- |
 | v1.0 | 2026-12-21 | Initial workflow: object creation, QC, clustering, marker analysis |
+| v1.1 | 2026-12-21 | QC threshold tightened: `percent.mt < 15` → `percent.mt < 10` (PR #1) |
+| v1.2 | 2026-12-21 | Clustering resolution 0.5 → 0.8; immune marker panel extended with CD4, CD8A, CD68, CD163 (PR #2) |
 
 ## Notes
 
