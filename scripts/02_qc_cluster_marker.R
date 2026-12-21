@@ -32,7 +32,7 @@ set.seed(2026100041)
 qc <- list(
   min_features_cell = 200,    # nFeature_RNA lower bound
   max_features_cell = 6000,   # nFeature_RNA upper bound
-  max_percent_mt    = 15      # mitochondrial percentage upper bound
+  max_percent_mt    = 10      # mitochondrial percentage upper bound
 )
 
 dr <- list(

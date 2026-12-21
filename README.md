@@ -109,7 +109,7 @@ docs/session_info_01.txt
 | Create object | `min.cells` | 3 |
 | Create object | `min.features` | 200 |
 | QC | `nFeature_RNA` | > 200 and < 6000 |
-| QC | `percent.mt` | < 15 |
+| QC | `percent.mt` | < 10 |
 | Normalization | method | LogNormalize (default) |
 | Variable genes | `nfeatures` | 3000 |
 | PCA | `npcs` | 50 |
@@ -124,6 +124,7 @@ All thresholds are recorded in `docs/analysis_notes.md` and should be adjusted a
 | Version | Branch | Date | Notes |
 | --- | --- | --- | --- |
 | v1.0 | `main` | 2026-12-21 | Initial workflow: object creation, QC, clustering and marker analysis |
+| v1.1 | `revision_1` → `main` (Pull Request #1) | 2026-12-21 | QC threshold tightened: `percent.mt < 15` → `percent.mt < 10` |
 
 ## Branch conventions
 

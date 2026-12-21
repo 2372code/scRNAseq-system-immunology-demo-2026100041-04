@@ -43,7 +43,7 @@ min.cells = 3
 min.features = 200
 nFeature_RNA > 200
 nFeature_RNA < 6000
-percent.mt < 15
+percent.mt < 10
 ```
 
 ## Dimensional reduction and clustering parameters
